@@ -1,0 +1,45 @@
+# Environment / secrets
+.env
+.env.local
+config.php
+db_config.php
+
+# Linux system files
+*~
+.cache/
+.Trash-*/
+
+# Logs
+*.log
+logs/
+
+# VS Code
+.vscode/
+
+# Temporary / backup files
+*.tmp
+*.bak
+*.swp
+
+# PHP Composer dependencies, only if used
+vendor/
+composer.phar
+
+# Database files, only if using local database file
+*.db
+*.sqlite
+*.sqlite3
+
+# Arduino build files
+build/
+*.hex
+*.elf
+*.bin
+
+# PlatformIO, only if used
+.pio/
+
+# Uploads / generated files, if your system creates them
+uploads/
+storage/
+cache/
